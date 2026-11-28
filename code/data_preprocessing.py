@@ -2,7 +2,6 @@ import os
 import cv2 as cv
 import math as m
 import numpy as np
-import pandas as pd
 import time as t
 import config as cf
 
