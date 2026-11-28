@@ -16,7 +16,7 @@
 
 ### Papers
 - Transformers: https://arxiv.org/pdf/1706.03762
-- Visions Transformers: https://arxiv.org/pdf/2010.11929
+- Vision Transformers: https://arxiv.org/pdf/2010.11929
 
 ### Videos
 
