@@ -42,6 +42,15 @@ We obtained image card data from Hugging Face and Kaggle and stored the grayscal
 - Pokemon (https://www.kaggle.com/datasets/ellimaaac/pokemon-tcg-all-image-cards)
 - Yu-Gi-Oh (https://www.kaggle.com/datasets/ioexception/yugioh-cards)
 
+## Model Evaluation
+The following are results from the 3 different versions of the models.
+
+| # | CNN | ViT | MobileViT |
+|---|---:|---:|---:|
+| 1 | 98.35% | 99.93% | 99.55% |
+| 2 | 97.43% | 99.657% | 99.82% |
+| 3 | 99.4% | 98.7% | 99.3% |
+
 ## Using the Application
 
 ### Requirements
