@@ -156,11 +156,23 @@ Classification Image #3: .\data\yugioh\yugioh_000001.jpg
 
 The live demo tracks card-shaped objects and draws a green box around them.
 When you see a green box that lines up fairly well with the card, click the space bar to start the classification.
-The demo will then display its predations on the screen.
+The demo will then display its predictions on the screen.
 It uses classifier #2.
 
-2. To classify a live image captured from your camera, run...
+2. To classify a live image captured from your camera, run either...
 
 ```bash
-python .\code\live_demo.py.
+python .\code\live_demo1.py.    OR      python .\code\live_demo2.py.
 ```
+
+- Live Demo 1 automatically detects a card, though it is somewhat finicky.
+- Live Demo 2 uses a static box where you can line up your card. This one is much easier to use.
+
+Using the Live Demo:
+1. Run the demo file.
+2. Hold up a trading card.
+3. Press the spacebar once the card is detected or inside the static box.
+4. Observe results from each model after a few seconds.
+5. Press Q to quit.
+
+DISCLAIMER: Despite the high accuracy on test images, real snapshots of cards in the demo do not get classified well.
