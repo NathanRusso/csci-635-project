@@ -204,7 +204,7 @@ def create_train_vit():
     # Train, Test, and Validation datasets used in the model
     train_dataset, test_dataset, validation_dataset = create_datasets_vit()
 
-    # Downloads the 32x32 patch size, 224x224 image large ViT model
+    # Downloads the 16x16 patch size, 224x224 image large ViT model
     model = keras_hub.models.ViTImageClassifier.from_preset(
         preset="vit_base_patch16_224_imagenet",
         num_classes=3,
