@@ -55,7 +55,7 @@ The following are results from the 3 different versions of the models.
 
 ### Notes
 
-The models versions for classifier 1 and 2 were trained and saved with different TensorFlow/Keras/KerasHub stacks, with classifier 3 needing a differnet versions of the packages in the stack and python in order to compile properly. Because of that the requirements below will be seperated into 2 different sections.
+The models versions for classifier 1 and 2 were trained and saved with different TensorFlow/Keras/KerasHub stacks, with classifier 3 needing a different versions of the packages in the stack and python in order to compile properly. Because of that the requirements below will be separated into 2 different sections.
 
 If you want to use the 3rd set of models, please use the requirements right below this. If you want to use the first 2 variations, please go to the **Requirements for Classifier 1 and 2** section
 
@@ -107,7 +107,6 @@ python -m venv .venv
 pip install -r requirements_classifier_1+2.txt
 ```
 
-
 ### Setup
 
 All models are uploaded to the Hugging Face repository.
@@ -130,7 +129,7 @@ There are 2 classifiers with their own set of models.
 Neither classifier was better than the other on all fronts.
 - Classifier #1 is the original, and its models were trained on perfect card scans/images.
 - Classifier #2 is the 2nd iteration , and its models were trained on altered card images which were changed to simulate real life conditions.
-- Classifier #2 is the newest one, and its models were trained on both altered card images which were changed to simulate real life conditions as well as perfect card scans/images.
+- Classifier #3 is the newest one, and its models were trained on both altered card images which were changed to simulate real life conditions as well as perfect card scans/images.
   
 #### Choose the Python environment
 
