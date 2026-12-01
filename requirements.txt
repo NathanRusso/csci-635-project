@@ -1,7 +1,7 @@
 datasets
 huggingface_hub>=1.5.0,<2.0.0
 kaggle
-keras-hub
+keras-hub==0.21.1
 keras-vision
 numpy
 opencv-python
@@ -10,6 +10,8 @@ pillow
 python-dotenv
 requests
 scikit-learn
-tensorflow
+tensorflow==2.20.0
+tensorflow-text==2.20.0
 tqdm
 urllib3
+keras==3.11.3
