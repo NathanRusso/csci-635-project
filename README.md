@@ -53,9 +53,15 @@ The following are results from the 3 different versions of the models.
 
 ## Using the Application
 
+### Notes
+
+The models versions for classifier 1 and 2 were trained and saved with different TensorFlow/Keras/KerasHub stacks, with classifier 3 needing a differnet versions of the packages in the stack and python in order to compile properly. Because of that the requirements below will be seperated into 2 different sections.
+
+If you want to use the 3rd set of models, please use the requirements right below this. If you want to use the first 2 variations, please go to the **Requirements for Classifier 1 and 2** section
+
 ### Requirements
 
-1. You **must** have **Python (3+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
+1. You **must** have **Python (3.12.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
 
 ```bash
 python --version
@@ -76,6 +82,31 @@ python -m venv .venv
 ```bash
 pip install -r requirements.txt
 ```
+
+### Requirements for Classifier 1 and 2
+
+1. You **must** have **Python (3.14.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
+
+```bash
+python --version
+```
+
+2. You **should** use a Python **virtual environment**. To create and activate the environment, run...
+
+```bash
+python -m venv .venv
+```
+
+```bash
+.\.venv\Scripts\activate
+```
+
+3. You **must** install all necessary **libraries**. To get the application requirements, run...
+
+```bash
+pip install -r requirements_classifier_1+2.txt
+```
+
 
 ### Setup
 
@@ -98,9 +129,22 @@ The CLI takes in a list of image paths and classifies each card using all 3 mode
 There are 2 classifiers with their own set of models.
 Neither classifier was better than the other on all fronts.
 - Classifier #1 is the original, and its models were trained on perfect card scans/images.
-- Classifier #2 is the newer one, and its models were trained on altered card images which were changed to simulate real life conditions.
+- Classifier #2 is the 2nd iteration , and its models were trained on altered card images which were changed to simulate real life conditions.
+- Classifier #2 is the newest one, and its models were trained on both altered card images which were changed to simulate real life conditions as well as perfect card scans/images.
+  
+#### Choose the Python environment
 
-1. To classify a list of images with the CLI #1 or #2, run either...
+Activate the environment for the classifier you want to run:
+
+| Classifier | Python version | Requirements |
+|---|---:|---|
+| #1 or #2 | 3.14 | `requirements-py314.txt` |
+| #3 | 3.12 | `requirements.txt` |
+
+#### Running a classifier
+
+1. To classify a list of images with the CLI #1, #2, or #3, run either...
+
 
 ```bash
 python .\code\classifier1.py --images image_1_path image_2_path ...
@@ -108,7 +152,9 @@ python .\code\classifier1.py --images image_1_path image_2_path ...
 ```bash
 python .\code\classifier2.py --images image_1_path image_2_path ...
 ```
-
+```bash
+python .\code\classifier3.py --images image_1_path image_2_path ...
+```
 - Example #1:
 
 ```bash
@@ -160,6 +206,35 @@ Classification Image #3: .\data\yugioh\yugioh_000001.jpg
         MobileViT:    [0.000 0.002 99.997], Yu-Gi-Oh
 
 ```
+
+- Example #3:
+
+```bash
+python .\code\classifier3.py --images .\data\mtg\mtg_000001.jpg .\data\pokemon\pokemon_000001.jpg .\data\yugioh\yugioh_000001.jpg
+
+[INFO] Importing libraries...
+[INFO] Running application...
+[INFO] Classifying image(s)...
+
+Classification Image #1: data/mtg/mtg_000001.jpg
+        CNN:          [99.981 0.019 0.000], Magic: The Gathering
+        ViT:          [100.000 0.000 0.000], Magic: The Gathering
+        MobileViT:    [60.378 37.908 1.713], Magic: The Gathering
+
+Classification Image #2: data/pokemon/pokemon_000001.jpg
+        CNN:          [0.264 99.726 0.010], Pokemon
+        ViT:          [0.000 100.000 0.000], Pokemon
+        MobileViT:    [5.591 94.352 0.057], Pokemon
+
+Classification Image #3: .\data\yugioh\yugioh_000001.jpg
+         CNN:          [3.758 16.017 80.225], Yu-Gi-Oh
+        ViT:          [0.000 0.000 100.000], Yu-Gi-Oh
+        MobileViT:    [15.284 0.007 84.709], Yu-Gi-Oh
+
+```
+
+
+
 
 #### Live Demo
 
