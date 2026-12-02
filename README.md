@@ -64,13 +64,13 @@ If you want to use the 3rd set of models, please use the requirements right belo
 1. You **must** have **Python (3.12.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
 
 ```bash
-python --version
+py --list
 ```
 
 2. You **should** use a Python **virtual environment**. To create and activate the environment, run...
 
 ```bash
-python -m venv .venv
+py -3.12 -m venv .venv
 ```
 
 ```bash
@@ -88,17 +88,17 @@ pip install -r requirements.txt
 1. You **must** have **Python (3.14.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
 
 ```bash
-python --version
+py --list
 ```
 
 2. You **should** use a Python **virtual environment**. To create and activate the environment, run...
 
 ```bash
-python -m venv .venv
+py -3.14 -m venv .venv_1_2
 ```
 
 ```bash
-.\.venv\Scripts\activate
+.\.venv_1_2\Scripts\activate
 ```
 
 3. You **must** install all necessary **libraries**. To get the application requirements, run...
