@@ -63,18 +63,37 @@ If you want to use the 3rd set of models, please use the requirements right belo
 
 1. You **must** have **Python (3.12.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
 
+Windows
 ```bash
 py --list
 ```
 
+MacOS
+```bash
+ls -1 /Library/Frameworks/Python.framework/Versions/
+```
+
+Linux
+```bash
+ls -1 /usr/bin/python3.*
+```
+
 2. You **should** use a Python **virtual environment**. To create and activate the environment, run...
 
+Windows
 ```bash
 py -3.12 -m venv .venv
 ```
-
 ```bash
 .\.venv\Scripts\activate
+```
+
+MacOS and Linux
+```bash
+python3.12 -m venv .venv
+```
+```bash
+source .venv/bin/activate
 ```
 
 3. You **must** install all necessary **libraries**. To get the application requirements, run...
@@ -87,18 +106,37 @@ pip install -r requirements.txt
 
 1. You **must** have **Python (3.14.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
 
+Windows
 ```bash
 py --list
 ```
 
+MacOS
+```bash
+ls -1 /Library/Frameworks/Python.framework/Versions/
+```
+
+Linux
+```bash
+ls -1 /usr/bin/python3.*
+```
+
 2. You **should** use a Python **virtual environment**. To create and activate the environment, run...
 
+Windows
 ```bash
 py -3.14 -m venv .venv_1_2
 ```
-
 ```bash
 .\.venv_1_2\Scripts\activate
+```
+
+MacOS and Linux
+```bash
+python3.14 -m venv .venv
+```
+```bash
+source .venv/bin/activate
 ```
 
 3. You **must** install all necessary **libraries**. To get the application requirements, run...
