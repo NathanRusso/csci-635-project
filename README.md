@@ -104,7 +104,7 @@ python -m venv .venv
 3. You **must** install all necessary **libraries**. To get the application requirements, run...
 
 ```bash
-pip install -r requirements_classifier_1+2.txt
+pip install -r requirements_1_2.txt
 ```
 
 ### Setup
@@ -137,7 +137,7 @@ Activate the environment for the classifier you want to run:
 
 | Classifier | Python version | Requirements |
 |---|---:|---|
-| #1 or #2 | 3.14 | `requirements-py314.txt` |
+| #1 or #2 | 3.14 | `requirements_1_2.txt` |
 | #3 | 3.12 | `requirements.txt` |
 
 #### Running a classifier
