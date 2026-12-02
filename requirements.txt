@@ -1,3 +1,4 @@
+# Classifier 3 dependencies (Python 3.12.16).
 datasets
 huggingface_hub>=1.5.0,<2.0.0
 kaggle
@@ -11,6 +12,7 @@ python-dotenv
 requests
 scikit-learn
 tensorflow==2.20.0
+# No native Windows wheel is published for tensorflow-text. please use WSL or macOS
 tensorflow-text==2.20.0
 tqdm
 urllib3

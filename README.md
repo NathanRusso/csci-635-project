@@ -59,6 +59,13 @@ The models versions for classifier 1 and 2 were trained and saved with different
 
 If you want to use the 3rd set of models, please use the requirements right below this. If you want to use the first 2 variations, please go to the **Requirements for Classifier 1 and 2** section
 
+### PLATFORM COMPATIBILITY
+
+For the 3rd iterations of the models: Due to Tensorflow-text 2.20.0, a necessary dependency, not having a native windows build, classifier3 ane live_demo3 can only be run through Linux, WSL, or macOS.
+
+classifier1, classifier2, live_demo1, and live_demo2 are able to be used on windows natively with no issues.
+
+
 ### Requirements
 
 1. You **must** have **Python (3.12.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
