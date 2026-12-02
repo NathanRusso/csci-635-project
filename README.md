@@ -109,6 +109,12 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+Linux: You might have to run this also...
+
+```bash
+sudo apt install -y libgl1
+```
+
 ### Requirements for Classifier 1 and 2
 
 1. You **must** have **Python (3.14.+)** installed. Downloads can be found at https://www.python.org/downloads/. To verify Python was installed, run...
